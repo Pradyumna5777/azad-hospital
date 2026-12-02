@@ -251,11 +251,21 @@ export default function Footer() {
           </p>
 
           <div className="flex items-center gap-5">
+                   {/* Developer Info Container */}
+          <div className="flex flex-col items-center md:items-end gap-1.5">
             <p className="text-xs text-slate-500 flex items-center gap-1.5">
-              Crafted with{' '}
-              <FaHeart className="text-red-500 animate-pulse" /> by{' '}
-              <span className="text-slate-300 font-semibold">Satyam Anand</span>
+              Crafted with <FaHeart className="text-brand-red animate-pulse" /> by Satyam Anand
             </p>
+            
+            <a 
+              href="tel:+917654470021" 
+              className="text-[11px] text-slate-400 hover:text-white transition-colors bg-slate-800/50 px-2.5 py-1 rounded-md border border-slate-700/50 tracking-wide"
+              title="Contact Developer"
+            >
+              +91 7654470021
+            </a>
+          </div>
+            
 
             {/* Back to top */}
             <button
